@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nayamal Bashir Nakib | Professional CV</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding:60px 20px 30px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header span{
+    color:#38bdf8;
+}
+
+header p{
+    margin-top:10px;
+    opacity:0.8;
+}
+
+/* Tabs */
+.tabs{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin:30px 0;
+}
+
+.tab-btn{
+    background:rgba(255,255,255,0.05);
+    border:none;
+    color:white;
+    padding:12px 20px;
+    margin:5px;
+    cursor:pointer;
+    border-radius:25px;
+    transition:0.3s;
+}
+
+.tab-btn:hover{
+    background:#38bdf8;
+}
+
+.tab-btn.active{
+    background:#38bdf8;
+}
+
+/* Content */
+.tab-content{
+    display:none;
+    max-width:1000px;
+    margin:auto;
+    padding:40px 20px;
+    animation:fadeSlide 0.6s ease forwards;
+}
+
+.tab-content.active{
+    display:block;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+ul{
+    margin-top:10px;
+    line-height:1.8;
+}
+
+a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+/* Animation */
+@keyframes fadeSlide{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nayamal <span>Bashir Nakib</span></h1>
+    <p>Warehouse & People Operations Lead | Recruitment | Process Improvement</p>
+</header>
+
+<div class="tabs">
+    <button class="tab-btn active" onclick="openTab('summary')">Summary</button>
+    <button class="tab-btn" onclick="openTab('experience')">Experience</button>
+    <button class="tab-btn" onclick="openTab('skills')">Skills</button>
+    <button class="tab-btn" onclick="openTab('soft')">Soft Skills</button>
+    <button class="tab-btn" onclick="openTab('awards')">Awards</button>
+    <button class="tab-btn" onclick="openTab('contact')">Contact</button>
+</div>
+
+<!-- Summary -->
+<div id="summary" class="tab-content active">
+    <div class="card">
+        Results-driven Warehouse and Operations Professional with 4+ years of experience in workforce coordination, warehouse leadership, and process optimization. Increased productivity by 40% and reduced operational costs by 25% through data-driven reporting and structured workflow improvements.
+    </div>
+</div>
+
+<!-- Experience -->
+<section>
+    <h2>Work Experience</h2>
+
+    <div class="card">
+        <h3>Sr. Associate – Coordination & Central Agent Management Team</h3>
+        <p><strong>Pathao Courier, Pathao Limited</strong></p>
+        <p>Oct 2025 – Present | Mohakhali, Dhaka</p>
+        <ul>
+            <li>Led nationwide onboarding and documentation verification ensuring full HR and compliance alignment.</li>
+            <li>Designed and delivered structured training programs on operational procedures, policies, and customer service standards.</li>
+            <li>Maintained audit-ready compliance and training records to support operational transparency.</li>
+            <li>Served as a central coordination bridge between Operations, HR, and Accounts for nationwide workforce management.</li>
+            <li>Prepared, consolidated, and validated attendance data for all non-management employees across the country.</li>
+            <li>Generated and verified monthly payroll sheets including overtime, holidays, and allowances with high accuracy.</li>
+            <li>Collaborated with regional teams to resolve discrepancies and ensure smooth payroll processing.</li>
+            <li>Recruited, interviewed, and assessed delivery agents to meet operational capacity and performance targets.</li>
+            <li>Streamlined reporting systems and cross-functional communication to reduce absenteeism and improve efficiency.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Sr. Associate – Central Warehouse</h3>
+        <p><strong>Pathao Courier</strong></p>
+        <p>Mar 2023 – Sep 2025 | Dhaka, Bangladesh</p>
+        <ul>
+            <li>Directed end-to-end warehouse operations including order processing, stock allocation, and dispatch management.</li>
+            <li>Led and supervised a 35-member operational team, consistently achieving daily and weekly KPIs.</li>
+            <li>Improved production efficiency by 20% through workflow restructuring and process optimization.</li>
+            <li>Reduced operational resource costs by 25% through data-driven performance monitoring.</li>
+            <li>Introduced structured reporting systems to enhance communication and operational control.</li>
+            <li>Ensured compliance with company policies, service standards, and delivery timelines.</li>
+            <li>Supported HR functions including attendance tracking, payroll preparation, and onboarding coordination.</li>
+            <li>Implemented performance-driven initiatives that strengthened team morale and productivity.</li>
+            <li><strong>Awarded Best Zone Lead (Q4 2024)</strong> for exceptional operational leadership.</li>
+        </ul>
+    </div>
+
+</section>
+
+
+<!-- Skills -->
+<div id="skills" class="tab-content">
+    <div class="card">
+        Warehouse Management | KPI Tracking | MS Excel (Advanced) | Payroll Management | Reporting & Analysis | Google Suite
+    </div>
+</div>
+
+<!-- Soft Skills -->
+<div id="soft" class="tab-content">
+    <div class="card">
+        <ul>
+            <li>Strategic Scheduling & Deadline Management</li>
+            <li>Effective Workload Prioritization</li>
+            <li>Operational Excellence Mindset</li>
+            <li>Adaptability in Dynamic Environments</li>
+            <li>KPI-Driven Performance Focus</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Awards -->
+<div id="awards" class="tab-content">
+    <div class="card">
+        <h3>Best Zone Lead – Q4 2024</h3>
+        <p>Central Warehouse, Pathao Courier</p>
+        <p>Recognized for operational excellence and leadership performance.</p>
+    </div>
+</div>
+
+<!-- Contact -->
+<div id="contact" class="tab-content">
+    <div class="card">
+        <p>Email: <a href="mailto:nayamalbashirnakib@gmail.com">nayamalbashirnakib@gmail.com</a></p>
+        <p>Phone: <a href="tel:01765600024">01765600024</a></p>
+        <p>LinkedIn: <a href="https://linkedin.com/in/nayamal-bashir-nakib-b51b49266" target="_blank">View Profile</a></p>
+    </div>
+</div>
+
+<script>
+function openTab(tabName){
+    let contents = document.querySelectorAll('.tab-content');
+    let buttons = document.querySelectorAll('.tab-btn');
+
+    contents.forEach(content => content.classList.remove('active'));
+    buttons.forEach(button => button.classList.remove('active'));
+
+    document.getElementById(tabName).classList.add('active');
+    event.target.classList.add('active');
+}
+</script>
+
+</body>
+</html>
